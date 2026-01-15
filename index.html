@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Modern Java &amp; Security Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "java-blue": "#007396",
+                        "security-green": "#00FF41",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glow-green {
+            filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.3));
+        }
+        .glow-blue {
+            filter: drop-shadow(0 0 8px rgba(19, 91, 236, 0.3));
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(16, 22, 34, 0.8);
+        }
+        .bg-grid {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-300">
+<header class="fixed top-0 z-50 w-full glass-nav border-b border-white/5">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1 rounded-lg">
+<span class="material-symbols-outlined text-white text-xl">security</span>
+</div>
+<span class="text-lg font-extrabold tracking-tight">Madior <span class="text-primary">Niang</span></span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#education">Education</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#languages">Languages</a>
+<div class="flex items-center gap-2 ml-4 px-3 py-1 bg-security-green/10 border border-security-green/20 rounded-full">
+<div class="w-2 h-2 rounded-full bg-security-green animate-pulse"></div>
+<span class="text-[10px] font-bold text-security-green uppercase tracking-wider">Available for Internship</span>
+</div>
+</nav>
+<div class="flex items-center gap-4">
+    <a href="cv_Madior_Niang.pdf" class="text-white hover:text-primary transition-colors" download="cv_Madior_Niang">
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all transform hover:scale-105">
+                Download CV
+            </button>
+</div>
+</div>
+</header>
+<main class="pt-16">
+<section class="relative overflow-hidden py-24 md:py-32">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none opacity-20">
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/30 rounded-full blur-[128px]"></div>
+<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-security-green/20 rounded-full blur-[128px]"></div>
+</div>
+<div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 mb-8">
+<span class="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">Full Stack Security Developer</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-black mb-8 leading-[1.1] tracking-tighter">
+                Secure Code. <br/>
+<span class="bg-gradient-to-r from-primary via-java-blue to-security-green bg-clip-text text-transparent">Robust Systems.</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                Java developer specializing in Spring Boot and enterprise security architectures. I build scalable backends protected by production-grade security protocols.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto px-8 py-4 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/25 hover:shadow-primary/40 transition-all"><a href="#projects"> 
+                    View Projects
+                </button>
+<button class="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 text-white font-bold rounded-xl border border-white/10 transition-all"><a href="mailto:madiorniang47@gmail.com" target="_blank"> 
+                    Let's Talk
+                </button>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-[#0c111a]" id="skills">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-12">
+<h2 class="text-3xl font-bold tracking-tight">Technical Proficiency</h2>
+<div class="h-1 w-12 bg-primary mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-java-blue/10 text-java-blue mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Backend</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">Core engine development with focus on concurrency and performance.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 text-[11px] font-bold bg-java-blue/10 text-security-green rounded">JAVA</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-primary/10 text-primary rounded">SPRING BOOT</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-slate-500/10 text-slate-400 rounded">HIBERNATE</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 text-primary mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">database</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Database</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">Relational and NoSQL databases.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 text-[11px] font-bold bg-primary/10 text-primary rounded">POSTGRESQL</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-red-500/10 text-red-500 rounded">MySQL</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-slate-500/10 text-slate-400 rounded">MONGODB</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-slate-500/10 text-slate-400 rounded">FIREBASE</span>
+
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5 hover:border-security-green/50 transition-colors group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-security-green/10 text-security-green mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">shield</span>
+</div>
+<h3 class="text-lg font-bold mb-2">Security</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">Implementing IAM, encryption, and vulnerability assessments.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 text-[11px] font-bold bg-security-green/10 text-security-green rounded">JWT</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-security-green/10 text-orange-400 rounded">OWASP</span>
+</div>
+</div>
+<div class="p-6 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors group">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-white/10 text-slate-400 mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">terminal</span>
+</div>
+<h3 class="text-lg font-bold mb-2">DevOps</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-4">Automated deployment pipelines and container orchestration.</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 text-[11px] font-bold bg-blue-500/10 text-blue-400 rounded">DOCKER</span>
+<span class="px-2 py-1 text-[11px] font-bold bg-orange-500/10 text-orange-400 rounded">CI/CD</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20" id="projects">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-12 text-center">
+<h2 class="text-3xl font-bold tracking-tight"> Experience and  Projects</h2>
+<p class="text-slate-500 mt-2">Some of my projects.</p>
+</div>
+<div class="relative group bg-background-light dark:bg-[#192233] border border-slate-200 dark:border-white/10 rounded-3xl overflow-hidden shadow-2xl">
+<div class="flex flex-col lg:flex-row">
+<div class="lg:w-1/2 p-8 md:p-12 flex flex-col justify-center">
+<div class="flex items-center gap-3 mb-4">
+<span class="px-3 py-1 bg-primary/20 text-primary text-[10px] font-extrabold rounded-full uppercase tracking-widest">Case Study</span>
+<span class="px-3 py-1 bg-security-green/20 text-security-green text-[10px] font-extrabold rounded-full uppercase tracking-widest">Live System</span>
+</div>
+<h3 class="text-4xl font-black mb-6">SchoolAdmin API</h3>
+<p class="text-slate-400 text-lg leading-relaxed mb-8">
+    SchoolAdmin API is a REST API developed with Spring Boot for the administrative management of a university. It allows you to manage students, teachers, courses, assessments, schedules, announcements, and much more. The API uses JWT for authentication and PostgreSQL as its database.                        </p>
+
+<div class="flex flex-wrap gap-3 mb-10">
+<span class="text-xs font-mono text-security-green" >#Java21</span>
+<span class="text-xs font-mono text-security-green">#SpringBoot3</span>
+<span class="text-xs font-mono text-security-green">#PostgreSQL</span>
+<span class="text-xs font-mono text-security-green">#JWT</span>
+<span class="text-xs font-mono text-security-green">#Docker</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 px-6 py-3 bg-white text-black font-bold rounded-lg hover:bg-slate-200 transition-colors">
+<a href="https://github.com/Madior74/Spring-Boot-Memory-Project-" target="_blank">
+<span class="material-symbols-outlined">code</span>
+                                View Source
+</a>
+                            </button>
+
+</div>
+</div>
+<div class="lg:w-1/2 relative min-h-[400px] bg-slate-900 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] rotate-12 bg-grid opacity-10"></div>
+<div class="absolute inset-12 rounded-xl bg-slate-800 border border-white/10 shadow-3xl overflow-hidden flex flex-col">
+<div class="h-8 bg-slate-700/50 flex items-center px-4 gap-2">
+<div class="w-2 h-2 rounded-full bg-red-500"></div>
+<div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+<div class="w-2 h-2 rounded-full bg-green-500"></div>
+<div class="ml-4 text-[10px] text-slate-500 font-mono italic">school-admin-service.java</div>
+</div>
+<div class="p-6 font-mono text-xs leading-relaxed overflow-hidden">
+<span class="text-purple-400">@RestController</span><br/>
+<span class="text-purple-400">@RequestMapping</span>(<span class="text-green-400">"/api/v1/students"</span>)<br/>
+<span class="text-primary">public class</span> <span class="text-yellow-300">StudentController</span> {<br/>
+                                  <span class="text-purple-400">@PreAuthorize</span>(<span class="text-green-400">"hasRole('ADMIN')"</span>)<br/>
+                                  <span class="text-purple-400">@PostMapping</span><br/>
+                                  <span class="text-primary">public</span> ResponseEntity&lt;Student&gt; <span class="text-blue-300">createStudent</span>(...) {<br/>
+                                    <span class="text-slate-500">// Secure audit logging</span><br/>
+                                    logger.<span class="text-blue-300">info</span>(<span class="text-green-400">"Admin creation triggered"</span>);<br/>
+                                    <span class="text-primary">return</span> studentService.<span class="text-blue-300">save</span>(request);<br/>
+                                  }<br/>
+                                }
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Application de collecte de donnees  -->
+<div class="m-8 ..."></div>
+<div class="max-w-7xl mx-auto px-6">
+    
+    <div class="relative group bg-background-light dark:bg-[#192233] border border-slate-200 dark:border-white/10 rounded-3xl overflow-hidden shadow-2xl">
+    <div class="flex flex-col lg:flex-row">
+    <div class="lg:w-1/2 p-8 md:p-12 flex flex-col justify-center">
+    <div class="flex items-center gap-3 mb-4">
+    <span class="px-3 py-1 bg-primary/20 text-primary text-[10px] font-extrabold rounded-full uppercase tracking-widest">Case Study</span>
+    <span class="px-3 py-1 bg-security-green/20 text-security-green text-[10px] font-extrabold rounded-full uppercase tracking-widest">Live System</span>
+    </div>
+    <h3 class="text-4xl font-black mb-6">Data Collection Application - Freelance Mission</h3>
+        <p>This application allows users to manage savings groups (tontines, mutual societies, associations), track meetings, contributions, loans, withdrawals, and other financial indicators. It also offers data export to Excel and the use of local notifications.</p>
+        <p class="text-slate-400 text-lg leading-relaxed mb-8">
+
+    <div class="flex flex-wrap gap-3 mb-10">
+    <span class="text-xs font-mono text-security-green" >#Flutter</span>
+    <span class="text-xs font-mono text-security-green">#Firebase</span>
+    <span class="text-xs font-mono text-security-green">#Excel</span>
+    </div>
+    <div class="flex items-center gap-4">
+    <button class="flex items-center gap-2 px-6 py-3 bg-white text-black font-bold rounded-lg hover:bg-slate-200 transition-colors">
+    <a href="https://github.com/Madior74/Spring-Boot-Memory-Project-" target="_blank">
+    <span class="material-symbols-outlined">code</span>
+                                    View Source
+    </a>
+                                </button>
+    
+    </div>
+    </div>
+    <div class="lg:w-1/2 relative min-h-[400px] bg-slate-900 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] rotate-12 bg-grid opacity-10"></div>
+    <div class="absolute inset-12 rounded-xl bg-slate-800 border border-white/10 shadow-3xl overflow-hidden flex flex-col">
+    <div class="h-8 bg-slate-700/50 flex items-center px-4 gap-2">
+    <div class="w-2 h-2 rounded-full bg-red-500"></div>
+    <div class="w-2 h-2 rounded-full bg-yellow-500"></div>
+    <div class="w-2 h-2 rounded-full bg-green-500"></div>
+    <div class="ml-4 text-[10px] text-slate-500 font-mono italic">group-service.dart</div>
+    </div>
+    <div class="p-6 font-mono text-xs leading-relaxed overflow-hidden">
+        <span class="text-slate-500">// Create</span><br/>
+
+        <span class="text-purple-400">Future&lt;void&gt;</span> <span class="text-primary">insertGroup</span>(<span class="text-purple-400">Map&lt;String, dynamic&gt;</span> <span class="text-yellow-300">group</span>) <span class="text-primary">async</span> {<br/>
+            &nbsp;&nbsp;<span class="text-primary">await</span> FirebaseFirestore.instance.collection(<span class="text-green-400">'groups'</span>).add(group);<br/>
+          }<br/>
+          
+          <span class="text-slate-500">// Get</span><br/>
+          <span class="text-purple-400">Future&lt;List&lt;DocumentSnapshot&lt;Object?&gt;?&gt;</span> <span class="text-primary">getAllGroups</span>() <span class="text-primary">async</span> {<br/>
+            &nbsp;&nbsp;QuerySnapshot&lt;Object?&gt; snapshot =<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;await FirebaseFirestore.instance.collection(<span class="text-green-400">"groups"</span>).get();<br/>
+            &nbsp;&nbsp;<span class="text-primary">return</span> snapshot.docs; <span class="text-slate-500">// Return the list of documents</span><br/>
+          }<br/>
+          
+         
+                                </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    
+</section>
+<section class="py-20 bg-background-light dark:bg-[#0c111a]" id="education">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-12">
+<h2 class="text-3xl font-bold tracking-tight">Education & Certifications</h2>
+<div class="h-1 w-12 bg-primary mt-4"></div>
+</div>
+<div class="mb-12">
+<h3 class="text-2xl font-bold mb-6">Education</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-primary/10 text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">school</span>
+</div>
+<h4 class="text-xl font-bold mb-4">Computer Science Degree</h4>
+<div class="space-y-3">
+<p class="text-slate-600 dark:text-slate-300 font-semibold">Bachelor's in Computer Science</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Catholic University of West Africa (UCAO/ISAE)</p>
+<p class="text-xs text-primary font-medium">2022 – 2025</p>
+<div class="mt-4 pt-4 border-t border-slate-200 dark:border-white/5">
+<p class="text-sm text-slate-600 dark:text-slate-400">Programming, System Administration, Databases</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mb-12">
+<h3 class="text-2xl font-bold mb-6">Professional Certifications</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex items-center gap-6 p-8 bg-background-dark/50 border border-white/5 rounded-2xl glow-blue group hover:bg-primary/5 transition-all">
+<div class="w-24 h-24 shrink-0 bg-white/10 rounded-xl flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-4xl text-java-blue">integration_instructions</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">IBM PROFESSIONAL</span>
+<h3 class="text-xl font-bold mt-1">Java Developer Specialization</h3>
+<p class="text-slate-500 text-sm mt-2 leading-relaxed">Advanced mastery of Java core, reactive programming, spring boot, docker, Agile methodologies and CI/CD.</p>
+<div class="mt-4 flex items-center gap-2 text-primary font-bold text-xs cursor-pointer group-hover:underline">
+<a href="https://coursera.org/share/0e3c9d767c84a91777804884359d057d" target="_blank">Verify Credential <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-6 p-8 bg-background-dark/50 border border-white/5 rounded-2xl glow-green group hover:bg-security-green/5 transition-all">
+<div class="w-24 h-24 shrink-0 bg-white/10 rounded-xl flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-4xl text-security-green">verified_user</span>
+</div>
+<div>
+<span class="text-[10px] font-bold text-security-green uppercase tracking-widest">IBM PROFESSIONAL</span>
+<h3 class="text-xl font-bold mt-1">Cybersecurity Analyst</h3>
+<p class="text-slate-500 text-sm mt-2 leading-relaxed">Focused on network security, incident response, log analysis and monitoring.</p>
+<div class="mt-4 flex items-center gap-2 text-security-green font-bold text-xs cursor-pointer group-hover:underline">
+<a href="https://coursera.org/share/08dc249284a5c9dfedcf3f813def9ed7" target="_blank">Verify Credential <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark" id="languages">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-12">
+<h2 class="text-3xl font-bold tracking-tight">Languages & Interests</h2>
+<div class="h-1 w-12 bg-security-green mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-security-green/10 text-security-green mb-6">
+<span class="material-symbols-outlined text-3xl">translate</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Languages</h3>
+<div class="space-y-4">
+<div>
+<p class="text-sm text-slate-600 dark:text-slate-300 font-semibold mb-1">English</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Technical (documentation, written)</p>
+</div>
+
+<div>
+<p class="text-sm text-slate-600 dark:text-slate-300 font-semibold mb-1">Spanish</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">B1 Level (Intermediate)</p>
+</div>
+<div>
+    <p class="text-sm text-slate-600 dark:text-slate-300 font-semibold mb-1">French</p>
+    <p class="text-xs text-slate-500 dark:text-slate-400">Bilingual</p>
+    </div>
+</div>
+</div>
+<div class="p-8 rounded-2xl bg-white dark:bg-background-dark border border-slate-200 dark:border-white/5">
+<div class="w-12 h-12 flex items-center justify-center rounded-xl bg-java-blue/10 text-java-blue mb-6">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Interests</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 text-xs font-semibold bg-security-green/10 text-security-green rounded-full">Cybersecurity</span>
+<span class="px-3 py-1 text-xs font-semibold bg-primary/10 text-primary rounded-full">DevOps</span>
+<span class="px-3 py-1 text-xs font-semibold bg-java-blue/10 text-java-blue rounded-full">Open-source projects</span>
+<span class="px-3 py-1 text-xs font-semibold bg-orange-500/10 text-orange-400 rounded-full">Agriculture</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="py-12 border-t border-white/5">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row items-center justify-between gap-8">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<div class="bg-primary/20 p-1 rounded-lg">
+<span class="material-symbols-outlined text-primary text-xl">security</span>
+</div>
+<span class="text-lg font-extrabold tracking-tight">Madior <span class="text-primary">Niang</span></span>
+</div>
+<p class="text-slate-500 text-sm">Building secure digital futures, one commit at a time 👌👌.</p>
+</div>
+<div class="flex items-center gap-6">
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 border border-white/10 hover:bg-primary transition-all group" href="https://www.linkedin.com/in/madior-niang-36a65a394/">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 border border-white/10 hover:bg-slate-700 transition-all" href="https://github.com/Madior74">
+<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-full bg-white/5 border border-white/10 hover:bg-security-green hover:text-black transition-all" href="mailto:madiorniang47@gmail.com">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+
+</footer>
+</main>
+
+</body></html>
+</body></html>
